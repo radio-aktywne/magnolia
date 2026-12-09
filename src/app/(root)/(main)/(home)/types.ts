@@ -1,4 +1,4 @@
 export namespace Keys {
   export type Path = never;
-  export type Query = "show";
+  export type Query = "from" | "page" | "show" | "to";
 }

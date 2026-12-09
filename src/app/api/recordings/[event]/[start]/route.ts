@@ -27,6 +27,7 @@ export async function GET(
     data: recordingsEventStartDownloadData,
     response: recordingsEventStartDownloadResponse,
   } = await state.current.apis.gecko.recordingsEventStartDownload({
+    parseAs: "stream",
     path: { event: pathParameters.event, start: pathParameters.start },
   });
 

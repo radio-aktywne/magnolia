@@ -212,7 +212,7 @@ export const ZRecordingsEventStartHeaddownloadPath = z.object({
 export const ZRecordingsEventStartUploadBody = z.unknown();
 
 export const ZRecordingsEventStartUploadHeaders = z.object({
-  "content-type": z.union([UploadRequestTypeSchema, z.string()]),
+  "Content-Type": z.union([UploadRequestTypeSchema, z.string()]),
 });
 
 export const ZRecordingsEventStartUploadPath = z.object({

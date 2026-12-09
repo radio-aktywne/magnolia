@@ -3,7 +3,6 @@ import { Select } from "@mantine/core";
 import { useSuspenseQuery } from "@tanstack/react-query";
 import Fuse from "fuse.js";
 import { useCallback, useMemo } from "react";
-import { MdOutlineRadio } from "react-icons/md";
 
 import type { ShowFilterInput } from "./types";
 
@@ -40,11 +39,9 @@ export function ShowFilter({ onShowChange, show }: ShowFilterInput) {
       data={data}
       filter={handleSearch}
       flex={1}
-      leftSection={<MdOutlineRadio />}
-      leftSectionPointerEvents="none"
       nothingFoundMessage={localization.localize(msg({ message: "No shows" }))}
       onChange={onShowChange}
-      placeholder={localization.localize(msg({ message: "Select show" }))}
+      placeholder={localization.localize(msg({ message: "All shows" }))}
       searchable={true}
       value={show ?? null}
     />

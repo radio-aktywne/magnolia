@@ -287,7 +287,7 @@ export type RecordingsEventStartDownloadResponses = {
   /**
    * Stream Response
    */
-  200: ReadableStream;
+  200: Blob | File | ReadableStream;
 };
 
 export type RecordingsEventStartDownloadResponse =
@@ -346,7 +346,7 @@ export type RecordingsEventStartHeaddownloadResponses = {
 };
 
 export type RecordingsEventStartUploadRequest = {
-  body: ReadableStream;
+  body: Blob | File | ReadableStream;
   headers: {
     /**
      * UploadRequestType

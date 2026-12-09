@@ -33,7 +33,7 @@ export const listShowRecordings =
                 .tz(event.timezone)
                 .format("YYYY-MM-DDTHH:mm:ss"),
             event: event.id,
-            limit: input.limit,
+            limit: input.limit === null ? null : input.offset + input.limit,
             order: input.order,
           });
 
@@ -54,7 +54,10 @@ export const listShowRecordings =
           .toSorted(
             (a, b) => a.start.diff(b.start) * (input.order === "asc" ? 1 : -1),
           )
-          .slice(0, input.limit ?? undefined)
+          .slice(
+            input.offset,
+            input.limit === null ? undefined : input.offset + input.limit,
+          )
           .map(async (data) => {
             const start = data.start.format("YYYY-MM-DDTHH:mm:ss");
 
