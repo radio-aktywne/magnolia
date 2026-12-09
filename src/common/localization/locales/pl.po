@@ -13,113 +13,155 @@ msgstr ""
 "Language-Team: \n"
 "Plural-Forms: \n"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:159
-msgid "{remaining, plural, other {...and # more.}}"
-msgstr "{remaining, plural, other {...i # więcej.}}"
-
 #: src/common/routing/constants.ts:5
 msgid "/"
 msgstr "/"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:59
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:29
+msgid "Access denied"
+msgstr "Brak dostępu"
+
+#: src/isomorphic/identity/components/identity-widget/main.tsx:53
 msgid "Account"
 msgstr "Konto"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:94
-#: src/client/example/components/example-widget/main.tsx:50
+#: src/isomorphic/identity/components/identity-widget/main.tsx:56
+msgid "All apps"
+msgstr "Wszystkie aplikacje"
+
+#: src/client/core/components/list-recordings-widget/components/range-filter/main.tsx:32
+msgid "All dates"
+msgstr "Wszystkie daty"
+
+#: src/client/core/components/list-recordings-widget/components/show-filter/main.tsx:44
+msgid "All shows"
+msgstr "Wszystkie audycje"
+
+#: src/client/core/components/list-recordings-widget/main.tsx:137
+#: src/client/example/components/example-widget/main.tsx:51
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:24
 msgid "An unexpected error occurred"
 msgstr "Wystąpił nieoczekiwany błąd"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:54
-msgid "Apps"
-msgstr "Aplikacje"
+#: src/app/(root)/(main)/(home)/page.tsx:21
+#: src/app/(root)/layout.tsx:45
+#: src/client/core/components/list-recordings-widget/main.tsx:165
+msgid "Archive"
+msgstr "Archiwum"
 
 #: src/app/(root)/layout.tsx:39
 msgid "Broadcast recordings app 📼"
 msgstr "Broadcast recordings app 📼"
 
+#: src/client/core/components/list-recordings-widget/main.tsx:216
+msgid "Date"
+msgstr "Termin"
+
+#: src/client/core/components/list-recordings-widget/components/recording-item/main.tsx:44
+msgid "Delete"
+msgstr "Usuń"
+
+#: src/client/core/components/list-recordings-widget/components/recording-item/main.tsx:43
+msgid "Download"
+msgstr "Pobierz"
+
 #: src/client/example/components/example-widget/components/example-form/main.tsx:34
 msgid "Enter some value"
 msgstr "Wprowadź jakąś wartość"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:40
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:22
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:17
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:20
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:23
 msgid "Error"
 msgstr "Błąd"
 
 #: src/app/(root)/error.tsx:11
-msgid "Error • magnolia"
-msgstr "Błąd • magnolia"
+msgid "Error • Archive"
+msgstr "Błąd • Archiwum"
 
-#: src/client/core/components/list-recordings-widget/components/range-filter/main.tsx:60
-msgid "Filter by date range"
-msgstr "Filtruj według zakresu dat"
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:18
+msgid "Error 403"
+msgstr "Błąd 403"
+
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:19
+msgid "Error 404"
+msgstr "Błąd 404"
+
+#: src/client/example/components/example-widget/main.tsx:71
+msgid "Example"
+msgstr "Przykład"
 
 #: src/app/(root)/forbidden.tsx:10
-msgid "Forbidden • magnolia"
-msgstr "Brak dostępu • magnolia"
+msgid "Forbidden • Archive"
+msgstr "Brak dostępu • Archiwum"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:51
-msgid "Info"
-msgstr "Informacja"
+#: src/client/example/components/example-widget/main.tsx:73
+msgid "Form"
+msgstr "Formularz"
 
-#: src/client/example/components/example-widget/main.tsx:39
-#: src/client/example/components/example-widget/main.tsx:60
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:35
+msgid "Home page"
+msgstr "Strona główna"
+
+#: src/client/example/components/example-widget/main.tsx:40
+#: src/client/example/components/example-widget/main.tsx:61
 msgid "Invalid input"
 msgstr "Nieprawidłowe dane wejściowe"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:65
+#: src/isomorphic/identity/components/identity-widget/main.tsx:60
 msgid "Logout"
 msgstr "Wyloguj się"
 
-#: src/app/(root)/layout.tsx:45
-msgid "magnolia"
-msgstr "magnolia"
-
-#: src/client/core/components/list-recordings-widget/main.tsx:142
+#: src/client/core/components/list-recordings-widget/main.tsx:206
 msgid "No recordings"
 msgstr "Brak zapisów transmisji"
 
-#: src/client/core/components/list-recordings-widget/components/show-filter/main.tsx:45
+#: src/client/core/components/list-recordings-widget/main.tsx:202
+msgid "No recordings match the filters"
+msgstr "Żadne zapisy nie pasują do filtrów"
+
+#: src/client/core/components/list-recordings-widget/components/show-filter/main.tsx:42
 msgid "No shows"
 msgstr "Brak audycji"
 
 #: src/app/(root)/not-found.tsx:15
-msgid "Not Found • magnolia"
-msgstr "Nie znaleziono • magnolia"
+msgid "Not Found • Archive"
+msgstr "Nie znaleziono • Archiwum"
 
-#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:15
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:30
 msgid "Page not found"
 msgstr "Nie znaleziono strony"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:88
+#: src/client/core/components/list-recordings-widget/main.tsx:131
 msgid "Recording already deleted"
 msgstr "Zapis transmisji jest już usunięty"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:100
+#: src/client/core/components/list-recordings-widget/main.tsx:143
 msgid "Recording deleted"
 msgstr "Usunięto zapis transmisji"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:130
+#: src/client/core/components/list-recordings-widget/main.tsx:182
 msgid "Recordings"
 msgstr "Zapisy transmisji"
 
-#: src/app/(root)/(main)/(home)/page.tsx:46
-msgid "Recordings • {showTitle} • magnolia"
-msgstr "Zapisy transmisji • {showTitle} • magnolia"
+#: src/client/core/components/list-recordings-widget/main.tsx:183
+msgid "Recordings · {count}"
+msgstr "Zapisy transmisji · {count}"
 
-#: src/app/(root)/(main)/(home)/page.tsx:25
-msgid "Recordings • magnolia"
-msgstr "Zapisy transmisji • magnolia"
-
-#: src/isomorphic/core/components/generic/error-widget/main.tsx:25
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:32
 msgid "Retry"
 msgstr "Spróbuj ponownie"
 
-#: src/client/core/components/list-recordings-widget/components/show-filter/main.tsx:47
-msgid "Select show"
-msgstr "Wybierz audycję"
+#: src/client/core/components/list-recordings-widget/main.tsx:213
+msgid "Show"
+msgstr "Audycja"
 
-#: src/isomorphic/core/components/generic/error-widget/main.tsx:16
+#: src/client/core/components/list-recordings-widget/main.tsx:219
+msgid "Size"
+msgstr "Rozmiar"
+
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:27
 msgid "Something went wrong"
 msgstr "Coś poszło nie tak"
 
@@ -127,19 +169,15 @@ msgstr "Coś poszło nie tak"
 msgid "Submit"
 msgstr "Wyślij"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:62
-msgid "Success"
-msgstr "Sukces"
-
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:73
-msgid "Warning"
-msgstr "Ostrzeżenie"
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:27
+msgid "This page doesn't exist"
+msgstr "Ta strona nie istnieje"
 
 #: src/server/orpc/vars/procedures/vars/example/vars/validate/main.ts:29
 msgid "Why did the chicken cross the road? To get to the other side."
 msgstr "Dlaczego kura przeszła przez ulicę? Żeby dostać się na drugą stronę."
 
-#: src/isomorphic/access/components/forbidden-widget/main.tsx:16
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:26
 msgid "You are not allowed to access this page"
 msgstr "Nie masz dostępu do tej strony"
 

@@ -10,7 +10,7 @@ function getDescription({}: ErrorMetadataUtilityInput = {}) {
 }
 
 function getTitle({}: ErrorMetadataUtilityInput = {}) {
-  return "Error • magnolia";
+  return "Error • Archive";
 }
 
 export default function GlobalError({ reset }: ErrorInput) {

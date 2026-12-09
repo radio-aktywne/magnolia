@@ -15,6 +15,7 @@ export const Schemas = {
     after: z.iso.datetime({ local: true }).optional(),
     before: z.iso.datetime({ local: true }).optional(),
     limit: z.number().int().nonnegative().nullable().default(10),
+    offset: z.number().int().nonnegative().default(0),
     order: ListOrderSchema.default("desc"),
     show: ShowsIdGetRequestSchema.shape.path.shape.id.nullish(),
   }),

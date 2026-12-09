@@ -198,7 +198,6 @@ export class Sdk extends HeyApiClient {
       RecordingsEventStartDownloadErrors,
       ThrowOnError
     >({
-      parseAs: "stream",
       requestValidator: async (data) =>
         await RecordingsEventStartDownloadRequestSchema.parseAsync(data),
       responseValidator: async (data) =>
@@ -250,10 +249,10 @@ export class Sdk extends HeyApiClient {
       ThrowOnError
     >({
       bodySerializer: null,
-      // @ts-expect-error
-      duplex: "half",
       requestValidator: async (data) =>
-        await RecordingsEventStartUploadRequestSchema.parseAsync(data),
+        await RecordingsEventStartUploadRequestSchema.omit({
+          headers: true,
+        }).parseAsync(data),
       responseValidator: async (data) =>
         await RecordingsEventStartUploadResponseSchema.parseAsync(data),
       url: "/recordings/{event}/{start}",

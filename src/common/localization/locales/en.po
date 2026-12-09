@@ -13,113 +13,155 @@ msgstr ""
 "Language-Team: \n"
 "Plural-Forms: \n"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:159
-msgid "{remaining, plural, other {...and # more.}}"
-msgstr "{remaining, plural, other {...and # more.}}"
-
 #: src/common/routing/constants.ts:5
 msgid "/"
 msgstr "/"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:59
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:29
+msgid "Access denied"
+msgstr "Access denied"
+
+#: src/isomorphic/identity/components/identity-widget/main.tsx:53
 msgid "Account"
 msgstr "Account"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:94
-#: src/client/example/components/example-widget/main.tsx:50
+#: src/isomorphic/identity/components/identity-widget/main.tsx:56
+msgid "All apps"
+msgstr "All apps"
+
+#: src/client/core/components/list-recordings-widget/components/range-filter/main.tsx:32
+msgid "All dates"
+msgstr "All dates"
+
+#: src/client/core/components/list-recordings-widget/components/show-filter/main.tsx:44
+msgid "All shows"
+msgstr "All shows"
+
+#: src/client/core/components/list-recordings-widget/main.tsx:137
+#: src/client/example/components/example-widget/main.tsx:51
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:24
 msgid "An unexpected error occurred"
 msgstr "An unexpected error occurred"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:54
-msgid "Apps"
-msgstr "Apps"
+#: src/app/(root)/(main)/(home)/page.tsx:21
+#: src/app/(root)/layout.tsx:45
+#: src/client/core/components/list-recordings-widget/main.tsx:165
+msgid "Archive"
+msgstr "Archive"
 
 #: src/app/(root)/layout.tsx:39
 msgid "Broadcast recordings app 📼"
 msgstr "Broadcast recordings app 📼"
 
+#: src/client/core/components/list-recordings-widget/main.tsx:216
+msgid "Date"
+msgstr "Date"
+
+#: src/client/core/components/list-recordings-widget/components/recording-item/main.tsx:44
+msgid "Delete"
+msgstr "Delete"
+
+#: src/client/core/components/list-recordings-widget/components/recording-item/main.tsx:43
+msgid "Download"
+msgstr "Download"
+
 #: src/client/example/components/example-widget/components/example-form/main.tsx:34
 msgid "Enter some value"
 msgstr "Enter some value"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:40
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:22
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:17
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:20
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:23
 msgid "Error"
 msgstr "Error"
 
 #: src/app/(root)/error.tsx:11
-msgid "Error • magnolia"
-msgstr "Error • magnolia"
+msgid "Error • Archive"
+msgstr "Error • Archive"
 
-#: src/client/core/components/list-recordings-widget/components/range-filter/main.tsx:60
-msgid "Filter by date range"
-msgstr "Filter by date range"
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:18
+msgid "Error 403"
+msgstr "Error 403"
+
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:19
+msgid "Error 404"
+msgstr "Error 404"
+
+#: src/client/example/components/example-widget/main.tsx:71
+msgid "Example"
+msgstr "Example"
 
 #: src/app/(root)/forbidden.tsx:10
-msgid "Forbidden • magnolia"
-msgstr "Forbidden • magnolia"
+msgid "Forbidden • Archive"
+msgstr "Forbidden • Archive"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:51
-msgid "Info"
-msgstr "Info"
+#: src/client/example/components/example-widget/main.tsx:73
+msgid "Form"
+msgstr "Form"
 
-#: src/client/example/components/example-widget/main.tsx:39
-#: src/client/example/components/example-widget/main.tsx:60
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:35
+msgid "Home page"
+msgstr "Home page"
+
+#: src/client/example/components/example-widget/main.tsx:40
+#: src/client/example/components/example-widget/main.tsx:61
 msgid "Invalid input"
 msgstr "Invalid input"
 
-#: src/isomorphic/identity/components/identity-widget/main.tsx:65
+#: src/isomorphic/identity/components/identity-widget/main.tsx:60
 msgid "Logout"
 msgstr "Logout"
 
-#: src/app/(root)/layout.tsx:45
-msgid "magnolia"
-msgstr "magnolia"
-
-#: src/client/core/components/list-recordings-widget/main.tsx:142
+#: src/client/core/components/list-recordings-widget/main.tsx:206
 msgid "No recordings"
 msgstr "No recordings"
 
-#: src/client/core/components/list-recordings-widget/components/show-filter/main.tsx:45
+#: src/client/core/components/list-recordings-widget/main.tsx:202
+msgid "No recordings match the filters"
+msgstr "No recordings match the filters"
+
+#: src/client/core/components/list-recordings-widget/components/show-filter/main.tsx:42
 msgid "No shows"
 msgstr "No shows"
 
 #: src/app/(root)/not-found.tsx:15
-msgid "Not Found • magnolia"
-msgstr "Not Found • magnolia"
+msgid "Not Found • Archive"
+msgstr "Not Found • Archive"
 
-#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:15
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:30
 msgid "Page not found"
 msgstr "Page not found"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:88
+#: src/client/core/components/list-recordings-widget/main.tsx:131
 msgid "Recording already deleted"
 msgstr "Recording already deleted"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:100
+#: src/client/core/components/list-recordings-widget/main.tsx:143
 msgid "Recording deleted"
 msgstr "Recording deleted"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:130
+#: src/client/core/components/list-recordings-widget/main.tsx:182
 msgid "Recordings"
 msgstr "Recordings"
 
-#: src/app/(root)/(main)/(home)/page.tsx:46
-msgid "Recordings • {showTitle} • magnolia"
-msgstr "Recordings • {showTitle} • magnolia"
+#: src/client/core/components/list-recordings-widget/main.tsx:183
+msgid "Recordings · {count}"
+msgstr "Recordings · {count}"
 
-#: src/app/(root)/(main)/(home)/page.tsx:25
-msgid "Recordings • magnolia"
-msgstr "Recordings • magnolia"
-
-#: src/isomorphic/core/components/generic/error-widget/main.tsx:25
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:32
 msgid "Retry"
 msgstr "Retry"
 
-#: src/client/core/components/list-recordings-widget/components/show-filter/main.tsx:47
-msgid "Select show"
-msgstr "Select show"
+#: src/client/core/components/list-recordings-widget/main.tsx:213
+msgid "Show"
+msgstr "Show"
 
-#: src/isomorphic/core/components/generic/error-widget/main.tsx:16
+#: src/client/core/components/list-recordings-widget/main.tsx:219
+msgid "Size"
+msgstr "Size"
+
+#: src/isomorphic/core/components/generic/error-widget/main.tsx:27
 msgid "Something went wrong"
 msgstr "Something went wrong"
 
@@ -127,19 +169,15 @@ msgstr "Something went wrong"
 msgid "Submit"
 msgstr "Submit"
 
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:62
-msgid "Success"
-msgstr "Success"
-
-#: src/isomorphic/notifications/hooks/use-notifications/main.ts:73
-msgid "Warning"
-msgstr "Warning"
+#: src/isomorphic/core/components/generic/not-found-widget/main.tsx:27
+msgid "This page doesn't exist"
+msgstr "This page doesn't exist"
 
 #: src/server/orpc/vars/procedures/vars/example/vars/validate/main.ts:29
 msgid "Why did the chicken cross the road? To get to the other side."
 msgstr "Why did the chicken cross the road? To get to the other side."
 
-#: src/isomorphic/access/components/forbidden-widget/main.tsx:16
+#: src/isomorphic/access/components/forbidden-widget/main.tsx:26
 msgid "You are not allowed to access this page"
 msgstr "You are not allowed to access this page"
 
