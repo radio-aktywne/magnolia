@@ -37,7 +37,7 @@ msgstr "All dates"
 msgid "All shows"
 msgstr "All shows"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:137
+#: src/client/core/components/list-recordings-widget/main.tsx:136
 #: src/client/example/components/example-widget/main.tsx:51
 #: src/isomorphic/core/components/generic/error-widget/main.tsx:24
 msgid "An unexpected error occurred"
@@ -45,7 +45,7 @@ msgstr "An unexpected error occurred"
 
 #: src/app/(root)/(main)/(home)/page.tsx:21
 #: src/app/(root)/layout.tsx:45
-#: src/client/core/components/list-recordings-widget/main.tsx:165
+#: src/client/core/components/list-recordings-widget/main.tsx:164
 msgid "Archive"
 msgstr "Archive"
 
@@ -53,7 +53,7 @@ msgstr "Archive"
 msgid "Broadcast recordings app 📼"
 msgstr "Broadcast recordings app 📼"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:216
+#: src/client/core/components/list-recordings-widget/main.tsx:215
 msgid "Date"
 msgstr "Date"
 
@@ -113,11 +113,11 @@ msgstr "Invalid input"
 msgid "Logout"
 msgstr "Logout"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:206
+#: src/client/core/components/list-recordings-widget/main.tsx:205
 msgid "No recordings"
 msgstr "No recordings"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:202
+#: src/client/core/components/list-recordings-widget/main.tsx:201
 msgid "No recordings match the filters"
 msgstr "No recordings match the filters"
 
@@ -133,19 +133,19 @@ msgstr "Not Found • Archive"
 msgid "Page not found"
 msgstr "Page not found"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:131
+#: src/client/core/components/list-recordings-widget/main.tsx:130
 msgid "Recording already deleted"
 msgstr "Recording already deleted"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:143
+#: src/client/core/components/list-recordings-widget/main.tsx:142
 msgid "Recording deleted"
 msgstr "Recording deleted"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:182
+#: src/client/core/components/list-recordings-widget/main.tsx:181
 msgid "Recordings"
 msgstr "Recordings"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:183
+#: src/client/core/components/list-recordings-widget/main.tsx:182
 msgid "Recordings · {count}"
 msgstr "Recordings · {count}"
 
@@ -153,11 +153,11 @@ msgstr "Recordings · {count}"
 msgid "Retry"
 msgstr "Retry"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:213
+#: src/client/core/components/list-recordings-widget/main.tsx:212
 msgid "Show"
 msgstr "Show"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:219
+#: src/client/core/components/list-recordings-widget/main.tsx:218
 msgid "Size"
 msgstr "Size"
 
