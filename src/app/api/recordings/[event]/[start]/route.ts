@@ -1,5 +1,6 @@
 import type { NextRequest } from "next/server";
 
+import { pick } from "es-toolkit/object";
 import { STATUS_CODES } from "http";
 import { connection } from "next/server";
 
@@ -9,6 +10,7 @@ import type { Keys } from "./types";
 import { isAuthenticated } from "../../../../../common/access/lib/is-authenticated";
 import { getIdentity } from "../../../../../server/identity/lib/get-identity";
 import { state } from "../../../../../server/state/vars/state";
+import { constants } from "./constants";
 import { Schemas } from "./schemas";
 
 export async function GET(
@@ -27,11 +29,24 @@ export async function GET(
     data: recordingsEventStartDownloadData,
     response: recordingsEventStartDownloadResponse,
   } = await state.current.apis.gecko.recordingsEventStartDownload({
+    headers: pick(
+      Object.fromEntries(request.headers),
+      constants.headers.request,
+    ),
     parseAs: "stream",
     path: { event: pathParameters.event, start: pathParameters.start },
   });
 
   if (recordingsEventStartDownloadData === undefined) {
+    if (recordingsEventStartDownloadResponse?.status === 304)
+      return new Response(null, {
+        headers: pick(
+          Object.fromEntries(recordingsEventStartDownloadResponse.headers),
+          constants.headers.response,
+        ),
+        status: 304,
+      });
+
     if (recordingsEventStartDownloadResponse?.status === 400)
       return new Response(STATUS_CODES[400], { status: 400 });
 
@@ -42,15 +57,10 @@ export async function GET(
   }
 
   return new Response(recordingsEventStartDownloadResponse?.body, {
-    headers: {
-      "Content-Length":
-        recordingsEventStartDownloadResponse!.headers.get("Content-Length")!,
-      "Content-Type":
-        recordingsEventStartDownloadResponse!.headers.get("Content-Type")!,
-      ETag: recordingsEventStartDownloadResponse!.headers.get("ETag")!,
-      "Last-Modified":
-        recordingsEventStartDownloadResponse!.headers.get("Last-Modified")!,
-    },
+    headers: pick(
+      Object.fromEntries(recordingsEventStartDownloadResponse!.headers),
+      constants.headers.response,
+    ),
     status: 200,
   });
 }

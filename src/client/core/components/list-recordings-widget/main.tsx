@@ -9,10 +9,7 @@ import { isUndefined } from "es-toolkit/predicate";
 import { useCallback, useEffect, useMemo } from "react";
 import { useDeepCompareMemo } from "use-deep-compare";
 
-import type {
-  ListRecordingsWidgetInput,
-  ListRecordingsWidgetQuery,
-} from "./types";
+import type { ListRecordingsWidgetInput } from "./types";
 
 import { LoadingWidget } from "../../../../common/core/components/generic/loading-widget";
 import { dayjs } from "../../../../common/dates/vars/dayjs";
@@ -83,9 +80,15 @@ export function ListRecordingsWidget({
       : Math.max(1, Math.ceil(count / constants.limit));
 
   const navigate = useCallback(
-    (query: ListRecordingsWidgetQuery) => {
+    (from?: string, show?: string, to?: string, page?: number) => {
       router.push(
-        createUrl({ path: path, query: omitBy(query, isUndefined) }).url,
+        createUrl({
+          path: path,
+          query: omitBy(
+            { from: from, page: page, show: show, to: to },
+            isUndefined,
+          ),
+        }).url,
       );
     },
     [path, router],
@@ -93,26 +96,26 @@ export function ListRecordingsWidget({
 
   useEffect(() => {
     if (pages !== undefined && page > pages)
-      navigate({ from: from, page: pages, show: show ?? undefined, to: to });
+      navigate(from, show ?? undefined, to, pages);
   }, [from, navigate, page, pages, show, to]);
 
   const handlePageChange = useCallback(
     (page: number) => {
-      navigate({ from: from, page: page, show: show ?? undefined, to: to });
+      navigate(from, show ?? undefined, to, page);
     },
     [from, navigate, show, to],
   );
 
   const handleShowChange = useCallback(
     (show: null | string) => {
-      navigate({ from: from, show: show ?? undefined, to: to });
+      navigate(from, show ?? undefined, to);
     },
     [from, navigate, to],
   );
 
   const handleRangeChange = useCallback(
     (range: [string, string] | null) => {
-      navigate({ from: range?.[0], show: show ?? undefined, to: range?.[1] });
+      navigate(range?.[0], show ?? undefined, range?.[1]);
     },
     [navigate, show],
   );
