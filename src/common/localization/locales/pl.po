@@ -37,23 +37,23 @@ msgstr "Wszystkie daty"
 msgid "All shows"
 msgstr "Wszystkie audycje"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:136
+#: src/client/core/components/list-recordings-widget/main.tsx:139
 #: src/client/example/components/example-widget/main.tsx:51
 #: src/isomorphic/core/components/generic/error-widget/main.tsx:24
 msgid "An unexpected error occurred"
 msgstr "Wystąpił nieoczekiwany błąd"
 
-#: src/app/(root)/(main)/(home)/page.tsx:21
-#: src/app/(root)/layout.tsx:45
-#: src/client/core/components/list-recordings-widget/main.tsx:164
+#: src/app/(root)/(main)/(home)/page.tsx:20
+#: src/app/(root)/layout.tsx:44
+#: src/client/core/components/list-recordings-widget/main.tsx:167
 msgid "Archive"
 msgstr "Archiwum"
 
-#: src/app/(root)/layout.tsx:39
+#: src/app/(root)/layout.tsx:38
 msgid "Broadcast recordings app 📼"
 msgstr "Broadcast recordings app 📼"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:215
+#: src/client/core/components/list-recordings-widget/main.tsx:218
 msgid "Date"
 msgstr "Termin"
 
@@ -113,11 +113,11 @@ msgstr "Nieprawidłowe dane wejściowe"
 msgid "Logout"
 msgstr "Wyloguj się"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:205
+#: src/client/core/components/list-recordings-widget/main.tsx:208
 msgid "No recordings"
 msgstr "Brak zapisów transmisji"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:201
+#: src/client/core/components/list-recordings-widget/main.tsx:204
 msgid "No recordings match the filters"
 msgstr "Żadne zapisy nie pasują do filtrów"
 
@@ -133,19 +133,19 @@ msgstr "Nie znaleziono • Archiwum"
 msgid "Page not found"
 msgstr "Nie znaleziono strony"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:130
+#: src/client/core/components/list-recordings-widget/main.tsx:133
 msgid "Recording already deleted"
 msgstr "Zapis transmisji jest już usunięty"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:142
+#: src/client/core/components/list-recordings-widget/main.tsx:145
 msgid "Recording deleted"
 msgstr "Usunięto zapis transmisji"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:181
+#: src/client/core/components/list-recordings-widget/main.tsx:184
 msgid "Recordings"
 msgstr "Zapisy transmisji"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:182
+#: src/client/core/components/list-recordings-widget/main.tsx:185
 msgid "Recordings · {count}"
 msgstr "Zapisy transmisji · {count}"
 
@@ -153,11 +153,11 @@ msgstr "Zapisy transmisji · {count}"
 msgid "Retry"
 msgstr "Spróbuj ponownie"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:212
+#: src/client/core/components/list-recordings-widget/main.tsx:215
 msgid "Show"
 msgstr "Audycja"
 
-#: src/client/core/components/list-recordings-widget/main.tsx:218
+#: src/client/core/components/list-recordings-widget/main.tsx:221
 msgid "Size"
 msgstr "Rozmiar"
 
